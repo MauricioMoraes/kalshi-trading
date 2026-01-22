@@ -1,0 +1,89 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Credentials and secrets (NEVER COMMIT!)
+config/credentials.yaml
+config/config.yaml
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+*_key.txt
+*_key.pem
+secrets/
+credentials/
+demo-mint-pc.txt
+
+# API keys
+api_key.txt
+**/api_keys/
+**/*key*.txt
+**/*key*.pem
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+logs/
+*.log
+
+# Test coverage
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Data files
+data/
+*.csv
+*.json
+backups/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+kalshi_trading.db
+backtest_results/
+trading_history/

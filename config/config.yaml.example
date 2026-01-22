@@ -1,0 +1,95 @@
+# Kalshi Trading Infrastructure Configuration
+# Copy this file to config.yaml and fill in your settings
+
+# Environment (development or production)
+environment: development
+
+# API Configuration
+api:
+  # Get API key from https://kalshi.com/account/api
+  # DO NOT commit actual API keys to version control
+  key: "your-api-key-here"
+
+  # Production: https://api.elections.kalshi.com
+  # Demo: https://demo-api.kalshi.co
+  host: "https://demo-api.kalshi.co"
+
+  # Rate limiting (requests per second)
+  rate_limit: 10
+
+  # Request timeout (seconds)
+  timeout: 30
+
+# Trading Configuration
+trading:
+  # Maximum position size as % of portfolio (0.10 = 10%)
+  max_position_size_pct: 0.10
+
+  # Maximum total exposure as % of portfolio (0.80 = 80%)
+  max_total_exposure_pct: 0.80
+
+  # Maximum market exposure as % of portfolio (0.30 = 30%)
+  max_market_exposure_pct: 0.30
+
+  # Maximum category exposure as % of portfolio (0.50 = 50%)
+  max_category_exposure_pct: 0.50
+
+  # Maximum daily loss as % of portfolio (0.05 = 5%)
+  max_daily_loss_pct: 0.05
+
+  # Maximum weekly loss as % of portfolio (0.10 = 10%)
+  max_weekly_loss_pct: 0.10
+
+  # Position sizing method: fixed_fraction, kelly, or fixed_amount
+  position_sizing_method: "fixed_fraction"
+
+# Strategy Configuration
+strategy:
+  # Minimum market volume to consider trading
+  min_liquidity_volume: 5000
+
+  # Maximum acceptable bid-ask spread (as % of price)
+  max_spread_pct: 0.05
+
+  # Kelly criterion fraction (0.5 = half Kelly)
+  kelly_fraction: 0.5
+
+# Logging Configuration
+logging:
+  # Log level: DEBUG, INFO, WARNING, ERROR
+  level: INFO
+
+  # Log directory
+  directory: "./logs"
+
+  # Log to console
+  console: true
+
+  # Log to file
+  file: true
+
+# Database Configuration
+database:
+  # SQLite database path
+  path: "kalshi_trading.db"
+
+# Cost Tracking
+costs:
+  # Trading fees (per contract)
+  # As of 2026: promotional 0% fees
+  maker_fee: 0.00
+  taker_fee: 0.00
+
+  # Withdrawal fee
+  withdrawal_fee: 2.00
+
+# Risk Management
+risk:
+  # Enable circuit breaker (stop trading after large loss)
+  circuit_breaker_enabled: true
+
+  # Circuit breaker threshold (as % of portfolio)
+  circuit_breaker_threshold: 0.10
+
+  # Auto-close positions on circuit breaker
+  auto_close_on_circuit_breaker: true
